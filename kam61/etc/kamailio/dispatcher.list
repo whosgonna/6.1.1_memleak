@@ -1,0 +1,22 @@
+ne format
+# setid(int)    destination(sip uri)    flags(int,opt)  priority(int,opt) attributes(str,opt)
+0               sip:uas1                8               10
+0               sip:uas2                8               10
+0               sip:uas3                8               10
+0               sip:uas4                8               10
+0               sip:uas5                8               10
+0               sip:uas6                8               10
+0               sip:uas7                8               10
+0               sip:uas8                8               10
+0               sip:uas9                8               10
+0               sip:uas10               8               10
+0               sip:uas11               8               10
+0               sip:uas12               8               10
+0               sip:uas13               8               10
+0               sip:uas14               8               10
+0               sip:uas15               8               10
+0               sip:uas16               8               10
+0               sip:uas17               8               10
+0               sip:uas18               8               10
+0               sip:uas19               8               10
+0               sip:uas20               8               10

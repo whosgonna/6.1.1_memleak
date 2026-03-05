@@ -1,0 +1,61 @@
+services:
+  kam61:
+    image: whosgonna/kam61leak:deb13_kam6.1.1
+    build:
+      context: .
+      args:
+        KAM_VER: 6.1
+        DEB_VER: 13
+    command: "-de"
+    volumes:
+      - ./kam61/etc/kamailio:/etc/kamailio
+
+  uas1: &uas
+    image: whosgonna/kam61leak:deb12_kam6.0
+    build:
+      context: .
+      args:
+        KAM_VER: 6.0
+        DEB_VER: 13
+    command: "-e"
+    volumes:
+      - ./uas/etc/kamailio:/etc/kamailio
+
+  uas2:
+    <<: *uas
+  uas3:
+    <<: *uas
+  uas4:
+    <<: *uas
+  uas5:
+    <<: *uas
+  uas6:
+    <<: *uas
+  uas7:
+    <<: *uas
+  uas8:
+    <<: *uas
+  uas9:
+    <<: *uas
+  uas10:
+    <<: *uas
+  uas11:
+    <<: *uas
+  uas12:
+    <<: *uas
+  uas13:
+    <<: *uas
+  uas14:
+    <<: *uas
+  uas15:
+    <<: *uas
+  uas16:
+    <<: *uas
+  uas17:
+    <<: *uas
+  uas18:
+    <<: *uas
+  uas19:
+    <<: *uas
+  uas20:
+    <<: *uas
