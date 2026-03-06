@@ -1,6 +1,7 @@
 services:
   kam61:
-    image: whosgonna/kam61leak:deb13_kam6.1.1
+    #image: whosgonna/kam61leak:deb13_kam6.1.1
+    image: whosgonna/kam61leak:deb13_kam6.0.6
     build:
       context: .
       args:
