@@ -1,3 +1,10 @@
+## FIXED
+
+Fix was merged into master branch (PR [79f5265]https://github.com/kamailio/kamailio/commit/79f5265057c99a6058bb92a3c0992fa1b9b0c121)).
+New container image `whosgonna/kam61leak:deb13_kamdev-nightly.2026-03-13` pushed
+to docker repo as proof.
+
+
 ## Memory leak in Kamailio 6.1.1 TM module
 
 Reproduced with a minimal kamailio config, all included into docker compose. Note
